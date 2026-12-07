@@ -43,8 +43,9 @@ function IsRowVisible(row)
     elseif k == "ost" then
         return OptStage("opt_ostsanity") > row.tier
     elseif k == "celestial" then
-        if not OptActive("opt_celestial_quests", false) then return false end
+        -- Defeat The Celestial isn't a quest: it stays unless the goal is the Celestial itself
         if row.defeat then return OptStage("opt_goal") < 3 end
+        if not OptActive("opt_celestial_quests", false) then return false end
     end
     return true
 end
@@ -116,15 +117,29 @@ for i = 1, #CURSE_SLOT_ORDER do
 end
 
 -- The goal row shows whichever Bloom/Celestial goal the seed uses.
+-- It is locked by default so it can't be marked by accident; click the lock first.
+GOAL_LOCKED = true
+do
+    local lock = makeItem("Goal locked (click to unlock)", "goal_lock", "images/goal_locked.png")
+    local function setLocked(v)
+        GOAL_LOCKED = v
+        lock.Icon = ImageReference:FromPackRelativePath(v and "images/goal_locked.png" or "images/goal_unlocked.png")
+        lock.Name = v and "Goal locked (click to unlock)" or "Goal unlocked (click to lock)"
+    end
+    lock.OnLeftClickFunc = function(item) setLocked(not GOAL_LOCKED) end
+    lock.OnRightClickFunc = function(item) setLocked(not GOAL_LOCKED) end
+end
 do
     local entry = { last = nil }
     local li = makeItem("Goal", "row_goal", "images/rows/blank_380x28.png")
     li.OnLeftClickFunc = function(item)
+        if GOAL_LOCKED then return end
         local v = CurrentVictoryRow()
         local done = toggleSection(v.path)
         if done and SendGoal then SendGoal() end
     end
     li.OnRightClickFunc = function(item)
+        if GOAL_LOCKED then return end
         setSection(CurrentVictoryRow().path, false)
     end
     entry.li = li

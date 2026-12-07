@@ -182,7 +182,7 @@
         ]
       },
       {
-        "name": "5 Temporary Curses",
+        "name": "4 Temporary Curses",
         "sections": [
           {
             "name": "Check",
@@ -195,55 +195,7 @@
         ]
       },
       {
-        "name": "Wish For Avarice or Wish For Life",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "ungate_1"
-        ]
-      },
-      {
-        "name": "Wish For Safety",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "ungate_1"
-        ]
-      },
-      {
-        "name": "Wish For Prosperity",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "ungate_1"
-        ]
-      },
-      {
-        "name": "Wish For Infinity",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "ungate_1"
-        ]
-      },
-      {
-        "name": "Wish For Luck",
+        "name": "Enrage A Guardian",
         "sections": [
           {
             "name": "Check",
@@ -474,18 +426,6 @@
         "access_rules": [
           "charger_class,ungate_2"
         ]
-      },
-      {
-        "name": "Abilityless Level (Level 3+) [Charger]",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "charger_class"
-        ]
       }
     ]
   },
@@ -682,18 +622,6 @@
         ],
         "access_rules": [
           "diver_class,seed_of_nullscape:2,ungate_1"
-        ]
-      },
-      {
-        "name": "Abilityless Level (Level 3+) [Diver]",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "diver_class"
         ]
       }
     ]
@@ -892,18 +820,6 @@
         "access_rules": [
           "spirit_class,ungate_1"
         ]
-      },
-      {
-        "name": "Abilityless Level (Level 3+) [Spirit]",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "spirit_class"
-        ]
       }
     ]
   },
@@ -1101,18 +1017,6 @@
         "access_rules": [
           "grappler_class,ungate_1"
         ]
-      },
-      {
-        "name": "Abilityless Level (Level 3+) [Grappler]",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "grappler_class"
-        ]
       }
     ]
   },
@@ -1309,18 +1213,6 @@
         ],
         "access_rules": [
           "glider_class,ungate_2"
-        ]
-      },
-      {
-        "name": "Abilityless Level (Level 3+) [Glider]",
-        "sections": [
-          {
-            "name": "Check",
-            "item_count": 1
-          }
-        ],
-        "access_rules": [
-          "glider_class"
         ]
       }
     ]

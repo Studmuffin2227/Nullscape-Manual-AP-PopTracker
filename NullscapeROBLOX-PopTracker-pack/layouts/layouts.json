@@ -157,7 +157,7 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
@@ -210,7 +210,7 @@
                         "row_any__3_husk_curses"
                       ],
                       [
-                        "row_any__5_temporary_curses"
+                        "row_any__4_temporary_curses"
                       ],
                       [
                         "row_any__become_concussed"
@@ -223,6 +223,9 @@
                       ],
                       [
                         "row_any__encounter_voidbound_enemy"
+                      ],
+                      [
+                        "row_any__enrage_a_guardian"
                       ],
                       [
                         "row_any__escape_with_spare_shield"
@@ -241,21 +244,6 @@
                       ],
                       [
                         "row_any__survive_voidbreaker_encounter"
-                      ],
-                      [
-                        "row_any__wish_for_avarice_wish_for_life"
-                      ],
-                      [
-                        "row_any__wish_for_infinity"
-                      ],
-                      [
-                        "row_any__wish_for_luck"
-                      ],
-                      [
-                        "row_any__wish_for_prosperity"
-                      ],
-                      [
-                        "row_any__wish_for_safety"
                       ]
                     ]
                   }
@@ -267,18 +255,37 @@
                   "content": [
                     {
                       "type": "group",
-                      "header": "Goal",
+                      "header": "Goal (click the lock to unlock)",
                       "v_alignment": "top",
                       "content": {
-                        "type": "itemgrid",
+                        "type": "array",
+                        "orientation": "horizontal",
                         "h_alignment": "left",
-                        "v_alignment": "top",
-                        "item_margin": "2,2",
-                        "item_size": "380,28",
-                        "rows": [
-                          [
-                            "row_goal"
-                          ]
+                        "content": [
+                          {
+                            "type": "itemgrid",
+                            "h_alignment": "left",
+                            "item_margin": "2,2",
+                            "item_size": "28,28",
+                            "margin": "5,5,0,5",
+                            "rows": [
+                              [
+                                "goal_lock"
+                              ]
+                            ]
+                          },
+                          {
+                            "type": "itemgrid",
+                            "h_alignment": "left",
+                            "item_margin": "2,2",
+                            "item_size": "348,28",
+                            "margin": "0,5,5,5",
+                            "rows": [
+                              [
+                                "row_goal"
+                              ]
+                            ]
+                          }
                         ]
                       }
                     },
@@ -346,10 +353,31 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
+                  }
+                },
+                {
+                  "type": "group",
+                  "header": "Classes (checks in logic)",
+                  "content": {
+                    "type": "itemgrid",
+                    "item_margin": "6,6",
+                    "item_size": 88,
+                    "h_alignment": "left",
+                    "rows": [
+                      [
+                        "nav_charger",
+                        "nav_diver",
+                        "nav_glider",
+                        "nav_grappler",
+                        "nav_prisoner",
+                        "nav_spirit",
+                        "nav_wanted"
+                      ]
+                    ]
                   }
                 }
               ]
@@ -371,9 +399,6 @@
                     "item_margin": "2,2",
                     "item_size": "380,28",
                     "rows": [
-                      [
-                        "row_charger__abilityless_level_level_3_charger"
-                      ],
                       [
                         "row_charger__all_gold_gifts_charger"
                       ],
@@ -451,10 +476,31 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
+                  }
+                },
+                {
+                  "type": "group",
+                  "header": "Classes (checks in logic)",
+                  "content": {
+                    "type": "itemgrid",
+                    "item_margin": "6,6",
+                    "item_size": 88,
+                    "h_alignment": "left",
+                    "rows": [
+                      [
+                        "nav_charger",
+                        "nav_diver",
+                        "nav_glider",
+                        "nav_grappler",
+                        "nav_prisoner",
+                        "nav_spirit",
+                        "nav_wanted"
+                      ]
+                    ]
                   }
                 }
               ]
@@ -476,9 +522,6 @@
                     "item_margin": "2,2",
                     "item_size": "380,28",
                     "rows": [
-                      [
-                        "row_diver__abilityless_level_level_3_diver"
-                      ],
                       [
                         "row_diver__all_gold_gifts_diver"
                       ],
@@ -556,10 +599,31 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
+                  }
+                },
+                {
+                  "type": "group",
+                  "header": "Classes (checks in logic)",
+                  "content": {
+                    "type": "itemgrid",
+                    "item_margin": "6,6",
+                    "item_size": 88,
+                    "h_alignment": "left",
+                    "rows": [
+                      [
+                        "nav_charger",
+                        "nav_diver",
+                        "nav_glider",
+                        "nav_grappler",
+                        "nav_prisoner",
+                        "nav_spirit",
+                        "nav_wanted"
+                      ]
+                    ]
                   }
                 }
               ]
@@ -581,9 +645,6 @@
                     "item_margin": "2,2",
                     "item_size": "380,28",
                     "rows": [
-                      [
-                        "row_glider__abilityless_level_level_3_glider"
-                      ],
                       [
                         "row_glider__all_gold_gifts_glider"
                       ],
@@ -661,10 +722,31 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
+                  }
+                },
+                {
+                  "type": "group",
+                  "header": "Classes (checks in logic)",
+                  "content": {
+                    "type": "itemgrid",
+                    "item_margin": "6,6",
+                    "item_size": 88,
+                    "h_alignment": "left",
+                    "rows": [
+                      [
+                        "nav_charger",
+                        "nav_diver",
+                        "nav_glider",
+                        "nav_grappler",
+                        "nav_prisoner",
+                        "nav_spirit",
+                        "nav_wanted"
+                      ]
+                    ]
                   }
                 }
               ]
@@ -686,9 +768,6 @@
                     "item_margin": "2,2",
                     "item_size": "380,28",
                     "rows": [
-                      [
-                        "row_grappler__abilityless_level_level_3_grappler"
-                      ],
                       [
                         "row_grappler__all_gold_gifts_grappler"
                       ],
@@ -766,10 +845,31 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
+                  }
+                },
+                {
+                  "type": "group",
+                  "header": "Classes (checks in logic)",
+                  "content": {
+                    "type": "itemgrid",
+                    "item_margin": "6,6",
+                    "item_size": 88,
+                    "h_alignment": "left",
+                    "rows": [
+                      [
+                        "nav_charger",
+                        "nav_diver",
+                        "nav_glider",
+                        "nav_grappler",
+                        "nav_prisoner",
+                        "nav_spirit",
+                        "nav_wanted"
+                      ]
+                    ]
                   }
                 }
               ]
@@ -865,10 +965,31 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
+                  }
+                },
+                {
+                  "type": "group",
+                  "header": "Classes (checks in logic)",
+                  "content": {
+                    "type": "itemgrid",
+                    "item_margin": "6,6",
+                    "item_size": 88,
+                    "h_alignment": "left",
+                    "rows": [
+                      [
+                        "nav_charger",
+                        "nav_diver",
+                        "nav_glider",
+                        "nav_grappler",
+                        "nav_prisoner",
+                        "nav_spirit",
+                        "nav_wanted"
+                      ]
+                    ]
                   }
                 }
               ]
@@ -890,9 +1011,6 @@
                     "item_margin": "2,2",
                     "item_size": "380,28",
                     "rows": [
-                      [
-                        "row_spirit__abilityless_level_level_3_spirit"
-                      ],
                       [
                         "row_spirit__above_the_beacon_s_clouds_spirit"
                       ],
@@ -970,10 +1088,31 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
+                  }
+                },
+                {
+                  "type": "group",
+                  "header": "Classes (checks in logic)",
+                  "content": {
+                    "type": "itemgrid",
+                    "item_margin": "6,6",
+                    "item_size": 88,
+                    "h_alignment": "left",
+                    "rows": [
+                      [
+                        "nav_charger",
+                        "nav_diver",
+                        "nav_glider",
+                        "nav_grappler",
+                        "nav_prisoner",
+                        "nav_spirit",
+                        "nav_wanted"
+                      ]
+                    ]
                   }
                 }
               ]
@@ -1072,7 +1211,7 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
@@ -1194,7 +1333,7 @@
               "content": [
                 {
                   "type": "group",
-                  "header": "Upgrades (click to set)",
+                  "header": "Upgrades",
                   "content": {
                     "type": "layout",
                     "key": "upgrades_block"
