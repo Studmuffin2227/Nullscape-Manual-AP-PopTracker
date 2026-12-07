@@ -43,9 +43,10 @@ function IsRowVisible(row)
     elseif k == "ost" then
         return OptStage("opt_ostsanity") > row.tier
     elseif k == "celestial" then
-        -- Defeat The Celestial isn't a quest: it stays unless the goal is the Celestial itself
-        if row.defeat then return OptStage("opt_goal") < 3 end
+        -- all Celestial checks need Celestial Quests on; Defeat The Celestial
+        -- also goes away when the goal is the Celestial itself
         if not OptActive("opt_celestial_quests", false) then return false end
+        if row.defeat then return OptStage("opt_goal") < 3 end
     end
     return true
 end
