@@ -1,3 +1,3 @@
 A Pop-Tracker for Sucrossnowstorm and I's implementation of NULLSCAPE APworld.
 
-You CANNOT send the [Goal] check with this, so connect to manual client if you need to goal.
+You can [Goal] check with this, but first you need to "unlock"" it manually, just click the lock.
